@@ -10,7 +10,7 @@
 图纸 → 房间/灯位识别 → 选灯 → 驱动 DIALux 落灯 → 实算 → 照度报告
 ```
 
-**当前发布：[v0.6.6](https://github.com/cjh-blip/optiflow-app/releases/tag/v0.6.6)** —— 从图纸到照度报告，一条链跑通。
+**当前发布：[v0.8.2](https://github.com/cjh-blip/optiflow-app/releases/tag/v0.8.2)** —— 从图纸到照度报告，一条链跑通。
 
 四个仓分工：
 
