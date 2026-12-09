@@ -10,10 +10,14 @@
 图纸 → 房间/灯位识别 → 选灯 → 驱动 DIALux 落灯 → 实算 → 照度报告
 ```
 
-三个仓分工：
+**当前发布：[v0.6.6](https://github.com/cjh-blip/optiflow-app/releases/tag/v0.6.6)（2026-12-09）**
+真机四步全绿：建房间 → 导型号 → 落灯 12 盏 → 计算并导出 PDF，实测 `Ē = 516 lx`。
+
+四个仓分工：
 
 | 仓 | 干什么 |
 |---|---|
+| [optiflow-app](https://github.com/cjh-blip/optiflow-app) | 交付壳：exe / 安装包打包与运行区四步（Tk 原生窗口 + core 逻辑层） |
 | [optiflow](https://github.com/cjh-blip/optiflow) | 平台层：IR、判据、五阶段工作流、报告 |
 | [dialux-compiler](https://github.com/cjh-blip/dialux-compiler) | 驱动层：用 UIA 操作没有 API 的 DIALux |
 | [dialux-furniture-catalog](https://github.com/cjh-blip/dialux-furniture-catalog) | 家具目录元数据清单（494 条家具 + 594 条 UI 条目） |
