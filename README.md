@@ -31,7 +31,7 @@
 ## 其他
 
 - **[ParableHeart](https://github.com/cjh-blip/ParableHeart)** —— 把心理学论文里的抽象概念写成寓言故事。
-- **[prompt-forge](https://github.com/cjh-blip/prompt-forge)** / **[plan](https://github.com/cjh-blip/plan)** / **[neat-freak](https://github.com/cjh-blip/neat-freak)** / **[standard-task-flow](https://github.com/cjh-blip/standard-task-flow)** —— 日常在用的 agent skills。
+- **[cjh-agent-skills](https://github.com/cjh-blip/cjh-agent-skills)** —— 日常在用的四个 agent skill（plan / standard-task-flow / neat-freak / prompt-forge），一套流程的四个环节。
 - **[3-provinces-6-ministries-agent](https://github.com/cjh-blip/3-provinces-6-ministries-agent)** —— 用三省六部制做多 agent 协同决策的玩具。
 
 ## 工具
