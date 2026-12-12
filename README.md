@@ -7,18 +7,18 @@
 **光枢 / OptiFlow** —— 把 DXF 图纸送进 DIALux 做照明计算，全链路自动化。
 
 ```
-图纸 → 房间/灯位识别 → 选灯 → 驱动 DIALux 落灯 → 实算 → 照度报告
+图纸（DXF） → 房间/家具/灯位识别 → 校验核对 → 驱动 DIALux 建模计算 → 合规报告
 ```
 
-**当前发布：[v0.8.2](https://github.com/cjh-blip/optiflow-app/releases/tag/v0.8.2)** —— 从图纸到照度报告，一条链跑通。
+**当前正式发布：[v0.9.0](https://github.com/cjh-blip/optiflow-app/releases/tag/v0.9.0)** —— 独立 Windows 桌面端（WebView2 壳 + 零依赖 exe），支持图纸核对交互与暗色模式。
 
 四个仓分工：
 
 | 仓 | 干什么 |
 |---|---|
-| [optiflow-app](https://github.com/cjh-blip/optiflow-app) | 交付壳：exe / 安装包打包与运行区四步（Tk 原生窗口 + core 逻辑层） |
-| [optiflow](https://github.com/cjh-blip/optiflow) | 平台层：IR、判据、五阶段工作流、报告 |
-| [dialux-compiler](https://github.com/cjh-blip/dialux-compiler) | 驱动层：用 UIA 操作没有 API 的 DIALux |
+| [optiflow-app](https://github.com/cjh-blip/optiflow-app) | 交付壳：WebView2 桌面端、HTTP 后端与 exe / 安装包打包链（tkinter 为回落） |
+| [optiflow](https://github.com/cjh-blip/optiflow) | 平台层：统一语义 IR、国标判据、预估算法、工作流与报告组装 |
+| [dialux-compiler](https://github.com/cjh-blip/dialux-compiler) | 解析与驱动层：DXF 解析、STF 导出，以及用 UIA 操作没有 API 的 DIALux |
 | [dialux-furniture-catalog](https://github.com/cjh-blip/dialux-furniture-catalog) | 家具目录元数据清单（494 条家具 + 594 条 UI 条目） |
 
 ## 几条我认的规矩
