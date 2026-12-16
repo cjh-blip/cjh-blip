@@ -11,6 +11,7 @@
 * **[dialux-furniture-catalog](https://github.com/cjh-blip/dialux-furniture-catalog)**：家具目录元数据清单（494 条家具 + 594 条 UI 条目）
 
 #### 其他
+* **[orienteering-course-setter](https://github.com/cjh-blip/orienteering-course-setter)**：定向越野路线设计 skill（ISOM/ISSprOM 地图解析、IOF 2018 检查点说明与 `.ppen` / IOF XML 3.0 导出）
 * **[cjh-agent-skills](https://github.com/cjh-blip/cjh-agent-skills)**：`plan` / `standard-task-flow` / `neat-freak` / `prompt-forge` 四个 workflow skill
 * **[3-provinces-6-ministries-agent](https://github.com/cjh-blip/3-provinces-6-ministries-agent)**：三省六部制多 agent 协同决策玩具
 
